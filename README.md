@@ -16,6 +16,12 @@ GitHub Actions behind it. The full platform is private; the public repository is
 showcase with the domain core, its tests running in CI, and the architecture docs. There is
 a [live demo](https://opscommerce-demo.rapidconfigs.com).
 
+**[FieldGuard](https://github.com/mFurkanHiz/fieldguard)** came out of that work. Encrypting a
+database column is easy; the parts nobody writes about are rotating the key a year later
+without rewriting the table, and noticing when a stored value has been edited. It is two small
+packages around .NET's AES-GCM, with a versioned payload format so the algorithm can change
+later, and 36 tests that are mostly about the failure cases.
+
 ### Other things here
 
 The rest of the repositories are older and smaller, and I have left them up on purpose. They
