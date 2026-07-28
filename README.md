@@ -1,49 +1,58 @@
-## Mert Furkan Hız
+# Mert Furkan Hız
 
-Backend developer, mostly .NET. I like the part of a system that nobody sees on the
-storefront: what happens to an order after the payment goes through, who reserves the stock,
-what the state machine is allowed to do next.
+**Backend Software Engineer | .NET / C# | APIs, integrations and operational systems**
 
-### What I am building
+I build backend-heavy products where business rules, integrations and operational workflows matter more than the storefront. My recent production work includes B2B/B2C travel systems, background workers, approval flows, payment and partner integrations, encryption pipelines, and SQL-backed operational modules.
 
-**[OpsCommerce](https://github.com/mFurkanHiz/opscommerce-showcase)** is the project I spend
-my time on. It is an operations-first commerce platform: order lifecycle, deposit payments,
-per-warehouse inventory with Available-To-Promise numbers, courier fulfillment, returns and
-production orders, all multi-tenant and all written to an audit trail you can replay.
+Based in Istanbul, Türkiye. Open to remote backend roles and relocation opportunities.
 
-ASP.NET Core on .NET 10, EF Core, SQL Server, Next.js 15 on the front, Docker Compose and
-GitHub Actions behind it. The full platform is private; the public repository is a curated
-showcase with the domain core, its tests running in CI, and the architecture docs. There is
-a [live demo](https://opscommerce-demo.rapidconfigs.com).
+## Selected work
 
-**[FieldGuard](https://github.com/mFurkanHiz/fieldguard)** came out of that work. Encrypting a
-database column is easy; the parts nobody writes about are rotating the key a year later
-without rewriting the table, and noticing when a stored value has been edited. It is two small
-packages around .NET's AES-GCM, with a versioned payload format so the algorithm can change
-later, and 36 tests that are mostly about the failure cases.
+### [OpsCommerce](https://github.com/mFurkanHiz/opscommerce-showcase)
 
-### Other things here
+An operations-first, multi-tenant commerce platform covering guarded order lifecycles, deposit payments, warehouse inventory with Available-To-Promise calculations, courier fulfillment, returns, production orders and a replayable audit trail.
 
-The rest of the repositories are older and smaller, and I have left them up on purpose. They
-are where I learned this stuff.
+- ASP.NET Core on .NET 10, EF Core and SQL Server
+- Explicit state machines and business-rule enforcement
+- Atomic stock reservations and overselling protection
+- 85+ tests in the full project; public domain tests run in CI
+- Docker Compose, GitHub Actions, Nginx and Cloudflare
+- [Live demo](https://opscommerce-demo.rapidconfigs.com)
 
-- **[GeoGuess](https://github.com/mFurkanHiz/GeoGuess)** — a GeoGuessr-style game API.
-  Haversine distances, an exponential scoring curve, and a
-  [Chrome extension](https://github.com/mFurkanHiz/GeoAddr) I wrote to collect the locations
-  because doing it by hand was unbearable.
-- **[food-order](https://github.com/mFurkanHiz/food-order)** — MERN, my first full-stack
-  project. React and Redux, Express, MongoDB, Stripe checkout.
-- **[ETrade](https://github.com/mFurkanHiz/ETrade)** — a seven-project layered solution.
-  Built it to find out what actually changes when you put a repository and a unit of work
-  between the controller and the database.
-- **[champions-league-simulator](https://github.com/mFurkanHiz/champions-league-simulator)** —
-  a group stage draw that has to respect pot and country constraints, which turns out to be
-  the hard part.
+The full application is private; the public repository contains a reviewable domain core, tests, architecture documentation and selected service-layer highlights.
 
-Each README says what the project does not do as well as what it does. That part is usually
-more useful.
+### [FieldGuard](https://github.com/mFurkanHiz/fieldguard)
 
-### Working with
+Two small .NET packages for authenticated field-level encryption using AES-256-GCM.
 
-`C#` `ASP.NET Core` `EF Core` `SQL Server` `JavaScript` `React` `Next.js` `Node.js`
-`Express` `MongoDB` `Docker` `GitHub Actions`
+- Versioned payload format
+- Key rotation without an immediate table rewrite
+- Tamper detection and explicit failure modes
+- EF Core `IsEncrypted(...)` integration
+- 36 tests, including corrupted payloads, retired keys and rotation scenarios
+
+### [GeoGuess](https://github.com/mFurkanHiz/GeoGuess)
+
+A backend API for a GeoGuessr-style game, with Haversine distance calculations, an exponential scoring curve and per-player panorama allocation. The companion [GeoAddr](https://github.com/mFurkanHiz/GeoAddr) Chrome extension collects Street View locations.
+
+### Earlier learning projects
+
+- [food-order](https://github.com/mFurkanHiz/food-order) — MERN full-stack ordering app with Redux, Express, MongoDB and Stripe
+- [ETrade](https://github.com/mFurkanHiz/ETrade) — seven-project ASP.NET Core MVC solution exploring repositories and Unit of Work
+- [BloggieWeb](https://github.com/mFurkanHiz/BloggieWeb) — ASP.NET Core MVC blog using repositories and EF Core many-to-many relationships
+- [champions-league-simulator](https://github.com/mFurkanHiz/champions-league-simulator) — constraint-aware group-stage draw and match simulation
+
+These repositories are kept public as an honest record of progression. Their READMEs describe both what works and what remains incomplete.
+
+## Production background
+
+Most recently, I worked on a production travel-tech platform serving B2B partners and B2C customers. My responsibilities included backend ownership for a corporate platform, entitlement and usage logic, approval workflows, route control, background automation, encryption, push notifications, and third-party integrations.
+
+## Core stack
+
+`C#` `ASP.NET Core` `.NET 8/9/10` `EF Core` `SQL Server` `REST APIs` `Background Workers` `Docker` `Linux` `Nginx` `GitHub Actions` `React` `Next.js` `Node.js` `MongoDB`
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/mertfurkanhiz)
+- [Email](mailto:mertfurkan.hiz@gmail.com)
