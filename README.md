@@ -31,6 +31,22 @@ Two small .NET packages for authenticated field-level encryption using AES-256-G
 - EF Core `IsEncrypted(...)` integration
 - 36 automated tests covering corruption, missing keys and rotation scenarios
 
+### [ResilientWorkerKit](https://github.com/mFurkanHiz/ResilientWorkerKit)
+
+A reliability layer for .NET background jobs: you keep writing plain jobs, the kit owns scheduling, retries, checkpoints, idempotency and execution history.
+
+- Targets .NET 8 and .NET 10; in-memory and EF Core stores proven against one shared contract test suite, SQL Server included
+- Crash-safe handling of planned runs (lease-based claims), failure classification and health checks
+- CI on Linux and Windows, about 86% line coverage, versioned releases
+
+### [JourneyOS](https://github.com/mFurkanHiz/journeyos-showcase)
+
+A door-to-door multimodal trip planner that composes whole journeys (walks, rides, flights, trains, ferries, waits, hotel nights) and scores them for fastest, cheapest and balanced profiles.
+
+- .NET 10 and React with Vite
+- Deterministic mock providers behind swappable adapter seams
+- Unit, integration and end-to-end tests in CI
+
 ## Engineering focus
 
 `C#` `ASP.NET Core` `.NET 8/9/10` `EF Core` `SQL Server` `REST APIs` `Background Workers` `Integrations` `Docker` `Linux` `Nginx` `GitHub Actions`
